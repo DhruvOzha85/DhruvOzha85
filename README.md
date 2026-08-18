@@ -105,38 +105,6 @@ Hi, I'm **Dhruv Ozha**, a Full Stack Developer based in **India 🇮🇳**. I'm 
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DhruvOzha85&theme=tokyonight" />
-
-<br/>
-
-<img width="32.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DhruvOzha85&theme=tokyonight" />
-<img width="32.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DhruvOzha85&theme=tokyonight" />
-<img width="32.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DhruvOzha85&theme=tokyonight" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DhruvOzha85&theme=tokyo-night&hide_border=true&area=true&bg_color=1a1b27&color=a78bfa&line=a78bfa&point=ffffff" />
-</div>
-
----
-
-## 🧩 LeetCode Stats
-
-<div align="center">
-  <a href="https://leetcode.com/u/DhruvOzha/">
-    <img src="https://leetcard.jacoblin.cool/DhruvOzha?theme=dark&font=Nunito&ext=contest&border=0&radius=20" alt="LeetCode Stats" />
-  </a>
-</div>
-
----
-
-<div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer&animation=fadeIn" />
 
 **⭐ Star my repos if you find them helpful! Happy Coding! 🚀**
