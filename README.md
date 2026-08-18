@@ -101,6 +101,8 @@ Hi, I'm **Dhruv Ozha**, a Full Stack Developer based in **India 🇮🇳**. I'm 
 
 ## 📊 GitHub Stats
 
+![samdev-pulse](https://samdev-pulse.vercel.app/api/profile?username=DhruvOzha85&theme=aiml&leetcode=DhruvOzha&align=center)
+
 <div align="center">
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DhruvOzha85&theme=tokyonight" />
